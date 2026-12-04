@@ -1,35 +1,14 @@
 {
   "status": "ok",
   "mode": "live-rss",
-  "updatedAt": "2026-12-03T21:31:11.345731+08:00",
-  "updatedLabel": "03/12/2026 21:31 MYT",
+  "updatedAt": "2026-12-04T16:24:50.319843+08:00",
+  "updatedLabel": "04/12/2026 16:24 MYT",
   "nextRefreshMinutes": 2,
-  "total": 22,
-  "selangorCount": 10,
+  "total": 24,
+  "selangorCount": 19,
   "articles": [
     {
       "id": 0,
-      "title": "Sultan Selangor seru alumni UPM derma RM10 sebulan bantu siswa",
-      "source": "Utusan Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY2Y4VmdtcnJIWkd3NVF5NmpjMkxLTV9lZjloNEc5OWpmZnRLeTY0MzkyR2JJcjhNNUQzR0d4Q2JHQXdvdmZqT1FuUGpDQ1FLT0xZQXI0dllPSTd1TWpfXzhqdDlvdFNGaENOYjRhZHV5cDVqUWE4UllDdy1fc0VubVZTbFQ1U3VTVWlZNmt2ZEtOeWwwQjFab21n?oc=5",
-      "dateShort": "01 Dis 2026",
-      "dateFull": "01 Disember 2026",
-      "timestamp": 1796080200,
-      "isoDate": "2026-12-01T07:10:00+08:00",
-      "isSelangor": true,
-      "isBantuan": false,
-      "category": "selangor",
-      "categories": [
-        "selangor",
-        "aktiviti"
-      ],
-      "badge": "Mahasiswa Selangor",
-      "image": "assets/images/selangor_shah_alam_night.jpg",
-      "summary": "Sorotan berita tempatan daripada Utusan Malaysia (01 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Utusan Malaysia (01 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Utusan Malaysia &bull; Diterbitkan pada <strong>01 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Utusan Malaysia):</strong> Sultan Selangor seru alumni UPM derma RM10 sebulan bantu siswa Utusan Malaysia</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Utusan Malaysia.</p>"
-    },
-    {
-      "id": 1,
       "title": "7,062 graduan warnai Konvokesyen UPM Ke-50",
       "source": "Kosmo! Online",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenZTOHFvaGNfN1JncElobF9FT0U0NHNwN1ZNY0l0SVRpUTRfSHEwS2o4ZkZDNVMzWTh0ZmJHalZCcEpPSXpmZzZzUDVMZDA2RS10WDdyallBYmE4Mmg3N1k0UTBBdEZuZFFSeWJISV9aNU9Wd0J3Wl93SlRJd2dJdW41d3M?oc=5",
@@ -45,12 +24,96 @@
         "aktiviti"
       ],
       "badge": "Mahasiswa Selangor",
-      "image": "assets/images/graduation.jpg",
+      "image": "assets/images/selangor_shah_alam_night.jpg",
       "summary": "Sorotan berita tempatan daripada Kosmo! Online (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Kosmo! Online (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Kosmo! Online &bull; Diterbitkan pada <strong>30 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Kosmo! Online):</strong> 7,062 graduan warnai Konvokesyen UPM Ke-50 Kosmo Online</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Kosmo! Online.</p>"
     },
     {
+      "id": 1,
+      "title": "Suasana hiba selubungi Majlis Konvokesyen UIAM ke-42",
+      "source": "Sinar Harian",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0RxNjJ0TldQeGNOZ1A2Q1VHMGNmek5yREE0WVhqYmtrWm1vZGxSUUlEVHBvSjB4eWpwR1UyLTF1SGRscXhXSUFEaVMtdTc0N1dJMTNYdFBhY0tQd2F4T0pScUtEN0FPazR5dkZQbVhmZ3RJNWFrdzQ3R0lyY2tIY2tSdHRSWmNWcHlyWXpnaWVIWDhQVUxZeHJsX0c1emRaNmZRM0dXVTM1UmZQanpTTnNHV0VPUmfSAVxBVV95cUxQUlhCMlVsM245X0RHZmpIVTZuYzVVZDdfNzNTeksxZEJEenpycDRTX1Jzek5WRElsaUpUN2xNU2daNUV3cXB0Tng0cHZGWWVWN01hbU1kTkZKWDQ1VA?oc=5",
+      "dateShort": "29 Nov 2026",
+      "dateFull": "29 November 2026",
+      "timestamp": 1795957080,
+      "isoDate": "2026-11-29T20:58:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/campus_life.jpg",
+      "summary": "Sorotan berita tempatan daripada Sinar Harian (29 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Sinar Harian (29 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Sinar Harian &bull; Diterbitkan pada <strong>29 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Sinar Harian):</strong> Suasana hiba selubungi Majlis Konvokesyen UIAM ke-42 | Sinar Harian Sinar Harian</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Sinar Harian.</p>"
+    },
+    {
       "id": 2,
+      "title": "Sultan Perak anugerah ijazah julung kali, Tengku Azizah antara 5,489 graduan Konvokesyen UIAM ke-42",
+      "source": "Astro Awani",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX0VEZUN4cXMyc3Aza2lVblRnZkVHVnlGYWtmeUdpV3U5UkY5ekRJQTc5NTQ3ajFLV0RvaVYxcV82S0dPdlBlZG8xQVZOVmZTRXA3R2thT0JwSnIxd0toQTBQTVZrQlBwQlVxMjZMcjF3cW1PSkhhVzFqZFUydllEOFhnTTU2dTU2ZEcwVUdyYTJhbW5mSUZ3M2FOaXlqUFRRbHE1VDRKUW5OUVFQVkdJXy1xVnpSdmt1dElZMDZ2TlBSTXU4TE9IcVZTYkY5bjdSZzlvME1VUQ?oc=5",
+      "dateShort": "28 Nov 2026",
+      "dateFull": "28 November 2026",
+      "timestamp": 1795852200,
+      "isoDate": "2026-11-28T15:50:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/graduation.jpg",
+      "summary": "Sorotan berita tempatan daripada Astro Awani (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Astro Awani (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Astro Awani &bull; Diterbitkan pada <strong>28 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Astro Awani):</strong> Sultan Perak anugerah ijazah julung kali, Tengku Azizah antara 5,489 graduan Konvokesyen UIAM ke-42 Astro Awani</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Astro Awani.</p>"
+    },
+    {
+      "id": 3,
+      "title": "UKM lahirkan graduan perintis odontologi forensik, perkukuh kepakaran negara",
+      "source": "Berita RTM",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVFNkc0JDNmZxcUdabFVLWkFHSTNjaEszdkRLQ0pWMEFCNGxxeDY2WS1qM2xSalNiMzBCaDR0ZWM0Ti1ZT2plOXUwNFFOVHk5ZUJWUF9HeFBaTmRMN2xiQ3cyNVJWTmJsWHpiaTFTMUhCOTM0TU9SWjVzc0hIZU5LbG82bzJiTXExc3ozbFJubWlmdzBwT1c0R0VzV241enRfTXZ4bF8tZXBYNXRZZ0tBcHpHaDNzZHVIQkhYM3NWc3MzanEzS1B0SllWOTFrWllwbGZFTlBwZGtIaWtzRnVFM0p6SC1nZw?oc=5",
+      "dateShort": "27 Nov 2026",
+      "dateFull": "27 November 2026",
+      "timestamp": 1795792532,
+      "isoDate": "2026-11-27T23:15:32+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/graduation.jpg",
+      "summary": "Sorotan berita tempatan daripada Berita RTM (27 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Berita RTM (27 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Berita RTM &bull; Diterbitkan pada <strong>27 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Berita RTM):</strong> UKM lahirkan graduan perintis odontologi forensik, perkukuh kepakaran negara Portal Berita RTM</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Berita RTM.</p>"
+    },
+    {
+      "id": 4,
+      "title": "Sisa pertanian jadi baja, mahasiswa UPM bawa inovasi ke Lawas dan Brunei",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczZ1X3FRZ0xvVFUyb29hTFB3akwwRmVnMFM0aGk1NUdOS1ZFNDU5ejZXdVVNdjF5MmVGT0lRUVZldEFaWFA5dlBkck5mT3BqeThLRXR1NzZNV282WWJ3eFl4YkhlZnFaV2ZQUE5qaGlXWGtUQ0dUUW5SMUVnU1VYZTR1Z0xMUlQyRWNVLXNMWkhDLUhMdGpyTFB4T2YxUUNGYXk3ajhoZlpkWlpPbnduRA?oc=5",
+      "dateShort": "24 Nov 2026",
+      "dateFull": "24 November 2026",
+      "timestamp": 1795505944,
+      "isoDate": "2026-11-24T15:39:04+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/study_group.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (24 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (24 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>24 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Sisa pertanian jadi baja, mahasiswa UPM bawa inovasi ke Lawas dan Brunei MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 5,
       "title": "Mahasiswa Universiti Malaya perkasa literasi kewangan pelajar SM Sains Selangor",
       "source": "MalaysiaGazette",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLTdlenNkQ1hESEgyZjBlWk1pbEs1NlNISTVlOS10UzYxZTdXZjVqdjdvelc4M19QVko3cVljTnkzNnc4c0x4Ml9MQlZYRGxfbk56OXZiYW1ETjI0S0dEQ01FR2dMaUZubEtGY1dnUXp1dWU2VE5iZXBqQl84OGsyZG9WX2plVHp5WktUSHhxVUVQV0cwT0xJb3FZSzFnelU1Q090cWpqMHV3WmZULS1UVUVTNDF0WkxtaGRR?oc=5",
@@ -67,12 +130,12 @@
         "aktiviti"
       ],
       "badge": "Mahasiswa Selangor",
-      "image": "assets/images/selangor_masjid_biru.jpg",
+      "image": "assets/images/campus_life.jpg",
       "summary": "Laporan terkini oleh MalaysiaGazette (08 September 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.",
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh MalaysiaGazette (08 September 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>08 September 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Mahasiswa Universiti Malaya perkasa literasi kewangan pelajar SM Sains Selangor MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
     },
     {
-      "id": 3,
+      "id": 6,
       "title": "Kerajaan Selangor bercadang tingkat penerima HPIPT kepada 5,000 pelajar",
       "source": "Harian Metro",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ196TmN2T2pkOFZiM3pMYVE2cEpFRTNybHdRTkc4QmJfRnlsODJDMDVzY2lfX1N3d0xIUDROeDdPRFZ6eTZ3ZVYzQ3JwM19BUHpnV3l0bWt2aTNZQnZoOHlDN05rSzV5T00xVTRoWmNpZHdxLVJIU1k3SEM4YXk4dFRyOE9hNXMyaXBPOXFkNThqbkZYRWNKLTZyZHNubWtnckN1YUxDY3Y0NmxpUWx1a0s5OUJhemJsLVZ1Q1l30gHDAUFVX3lxTE1CZ1l5ZS1SYlJ2R2Nrd3JYVFgyaTdHajJrTG1WanA2SWk0T2l1Q0NlVmU1NVNfMGNFZ1BzT1VpTVZseFNjVmJETG9DdjFBZFlWSkdQZlkwLUZacFRoVTAzdHlOQUNNSzk3blZwQUNPaTg1Z083ZTR3cFpaeG5MYXFVbXd6RjNnY0d1UE5YWGcwMEFTWENLRGZlb3NIM1ZzaUdudnJ2WUdvU1VjRkZvSnI3aDFCdFpWY1pkVnFnQ1dtM01CTQ?oc=5",
@@ -88,12 +151,12 @@
         "bantuan"
       ],
       "badge": "Mahasiswa Selangor",
-      "image": "assets/images/campus_life.jpg",
+      "image": "assets/images/selangor_masjid_biru.jpg",
       "summary": "Laporan terkini oleh Harian Metro (06 Ogos 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.",
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh Harian Metro (06 Ogos 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>06 Ogos 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Kerajaan Selangor bercadang tingkat penerima HPIPT kepada 5,000 pelajar Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "Selangor berhasrat tambah penerima Hadiah Pengajian IPT kepada 5,000",
       "source": "MalaysiaGazette",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYTlJY3dzSmNYNkFqaEw2OXAtWDZ2anFOczRQVTBRNjFxNm9fakFFSFZxY3lqUDh0cGVVMm9va0JBdTZtbGwxc2NrX2tablRUcU00N0xCUWZNbVNuSmVfY01temhUcTJSN3YtVnZUb2NYR3psNzRnQWFCVV8wbFpQM0ZscTgzbVl6enZWclJFbWJwekhRMFk2bmZlbXdsenBTZEFsS3ZXU2NZNFE?oc=5",
@@ -109,12 +172,12 @@
         "aktiviti"
       ],
       "badge": "Mahasiswa Selangor",
-      "image": "assets/images/selangor_masjid_biru.jpg",
+      "image": "assets/images/campus_life.jpg",
       "summary": "Sorotan berita tempatan daripada MalaysiaGazette (06 Ogos 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (06 Ogos 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>06 Ogos 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Selangor berhasrat tambah penerima Hadiah Pengajian IPT kepada 5,000 MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "Selangor berhasrat tingkatkan jumlah penerima HPIPT 5,000 pelajar pada 2027",
       "source": "Berita RTM",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXN6b1JsRmxoLUp4WlEtSUhnTy1SbXJLS3BBNzhvYlBMc05xVlFEdUdfQjBSN29qMmkyMEpqRWM2eElNeTBFeEtXWjcwSVBBdHlaWC1QaURGajZyX1JkM3BwMnp1VEVpYzJzeVdRM3NVUlhlV1oyLXptdkRDeTVubElOYjktOHlDb0dRWFhaTXc4N2t4R1VVNGJBQVd3Z3Y0MzdOdS02b3B6YkxaNWFJZC0wV2IzbHd3bTJrTkh5YWxJNU5uNmdFbXFrazU4bWhXbF9rVklNZTdaOThGRV9jTlo1M28?oc=5",
@@ -130,12 +193,75 @@
         "bantuan"
       ],
       "badge": "Mahasiswa Selangor",
-      "image": "assets/images/campus_life.jpg",
+      "image": "assets/images/selangor_masjid_biru.jpg",
       "summary": "Laporan terkini oleh Berita RTM (06 Ogos 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.",
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh Berita RTM (06 Ogos 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Berita RTM &bull; Diterbitkan pada <strong>06 Ogos 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Berita RTM):</strong> Selangor berhasrat tingkatkan jumlah penerima HPIPT 5,000 pelajar pada 2027 Portal Berita RTM</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Berita RTM.</p>"
     },
     {
-      "id": 6,
+      "id": 9,
+      "title": "Tiada yang tertinggal: UKM prihatin kebajikan mahasiswa",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3ROQWh4X3B6RDFiUmdHeW10R2pGVDNvcXptajhqZm5oTkhRZGNkYmZCSjBZMXpkZk5sSlZhS1BxMk1odkduTXNncENuM2Z4TW5ydVhsMDRWakJOeHRldU9qV0Nyc2ZVLUlhTWtpR1dTRWkwa1lLRjJtUThsSjRPV0xHZ09Eb2F2MHhSMjA1MThDMlJCSE9SUjBR?oc=5",
+      "dateShort": "27 Jun 2026",
+      "dateFull": "27 Jun 2026",
+      "timestamp": 1782543600,
+      "isoDate": "2026-06-27T15:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/study_group.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (27 Jun 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (27 Jun 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>27 Jun 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Tiada yang tertinggal: UKM prihatin kebajikan mahasiswa MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 10,
+      "title": "Misi Mahasiswa 3.0: UKM teruskan usaha perkasa komuniti luar bandar",
+      "source": "Berita RTM",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOEg0YnN4WHFqM1lUUmYySHc4XzhRWF9ua1hlTFpra3JzQjlHbHlTX3JkczdTSTNiallIZnczS0hLSWxwdUtqOVRhZ0pTYVJuLUtCdVIzUVlMcnFzaklrendXTUhlTTZUcFluWTR1eEhucjhlOXQzSDNmczZfaWg0SWljeEVESmxUbGlUVTdHRU5BOG45dlVaaUpJQkNfM0ZRSldUd1V5elBkYnh3WHFIMzFYck1kSFlEM0V3eGZMVE53bFo5VUpCYzFhUm52VWlsRnJEcmpVVmhMQQ?oc=5",
+      "dateShort": "21 Apr 2026",
+      "dateFull": "21 April 2026",
+      "timestamp": 1776754800,
+      "isoDate": "2026-04-21T15:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/study_group.jpg",
+      "summary": "Sorotan berita tempatan daripada Berita RTM (21 April 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Berita RTM (21 April 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Berita RTM &bull; Diterbitkan pada <strong>21 April 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Berita RTM):</strong> Misi Mahasiswa 3.0: UKM teruskan usaha perkasa komuniti luar bandar Portal Berita RTM</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Berita RTM.</p>"
+    },
+    {
+      "id": 11,
+      "title": "UPM peneraju kebolehpasaran graduan, 18 bidang raih penarafan 6 bintang majikan",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFY3Ul9FVmVEbGV6dG50a0ZCU1U5SERQSzdqMHFLaXp6S3ZScVZjMnJyN1o4NHIxaEFaVGJ6YmpBeURJdm5YRks2WkczOWtnR3dMQzFJV0ZVTm5ZaElMSFFQbW91dkZqLWZnd0hXNVFBTk5yQXVrVWt0ZjY4Yzk5WFdYbHA5T2lveWVUNGhiRVFlUklCUE5taWJSQ3ROQ3JMejdSZmU0aVJGcHZUSG82ZU9SWE40N1ZINEE?oc=5",
+      "dateShort": "14 Apr 2026",
+      "dateFull": "14 April 2026",
+      "timestamp": 1776150000,
+      "isoDate": "2026-04-14T15:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/graduation.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (14 April 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (14 April 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>14 April 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> UPM peneraju kebolehpasaran graduan, 18 bidang raih penarafan 6 bintang majikan MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 12,
       "title": "Permohonan tajaan Dermasiswa Khas Pengajian Tinggi Selangor dibuka - JAIS",
       "source": "Sinar Bestari",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRGVZNW9oZENYT05RWFVHUFJBNWMxYlRRQzhDOG1PRnJUTFVuaTlrZGJGcWNPSVJyRnpsWnFkS1dBX1NxbnFkdTZpY0IyTjZ6R2RpaGZxaVZoWllGT0t5Q3p6TWNnVkFFQ2w1MWgyNnd2YmlUYnFyaUZBamRzME5mbFFYSWw1UVV5Tld1QkJNa3k1TkRLandiRm82NGlwbTNkR2o3UXdOTVJsT2pCOVk3enJJZEdEUzhMZ1lrYTNLUGpOVFZKZUF4RFp3am56eUHSAWhBVV95cUxQWlVqMmtrYVJQbC0tVGNTUTJnQ1lhNTVWWGkzN2xTREp4R19qVTRaTS02SEN4UkVkSEVBalQwLXk0NUtIN3R0YnRKQ0VnVEhXdll4VnZlMjRKakIza080UDdaOENqaXBYcA?oc=5",
@@ -156,7 +282,7 @@
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh Sinar Bestari (09 April 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Sinar Bestari &bull; Diterbitkan pada <strong>09 April 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Sinar Bestari):</strong> Permohonan tajaan Dermasiswa Khas Pengajian Tinggi Selangor dibuka - JAIS | Sinar Bestari Sinar Bestari</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Sinar Bestari.</p>"
     },
     {
-      "id": 7,
+      "id": 13,
       "title": "Permohonan Hadiah Pengajian IPT anak Selangor dibuka semula hingga 14 April",
       "source": "Astro Awani",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXVjN0tBaGdLcXFrd3BNYndLTXV2TExFb083dXJ2UzR1VjhwQVdkUlNNSTJOUzhGbTNMSmFrMDRITFc3R0dQZ1R0YkNJazdkM2Fnai1ncEZmVnNTYkstdUlzQ2xpVGpuSVF1dG80ckRHXzF4X2s5Z19mSlVMMDctSHdZWmI4WGpEbllUcUdQRFhwbXhMc1ltV0hoaTQyN29fS0R2dXM5T0hfLWV4U2FpaFFTeGFITnBDOGc?oc=5",
@@ -177,7 +303,49 @@
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Astro Awani (30 Mac 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Astro Awani &bull; Diterbitkan pada <strong>30 Mac 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Astro Awani):</strong> Permohonan Hadiah Pengajian IPT anak Selangor dibuka semula hingga 14 April Astro Awani</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Astro Awani.</p>"
     },
     {
-      "id": 8,
+      "id": 14,
+      "title": "Sentuhan mahasiswa UNISEL ceriakan anak-anak OKU di PDK Sungai Buloh",
+      "source": "Sinar Bestari",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLVE5WmMxS3J2LTc2OTVGWGlOQXk2MWRWeWZyU1pSNVZIU2FRd2lqWUkwS1dYUnc0dmZnd2NYNGt3SWs4X1R5UzB2RkdVMVVzRG9PSGFhemRJTnMxTV96Vi0yX2R3cURUbG1BTHl6S0tqZEtpY0hXM0syeXYwX2lwSjF5V1RhSzM0VXR5OVBQUzR4S0RMUFRzVlRXX2hRUG54aXhZaHpMbDVneDBzbDlSdHF5bHluMklVUmdDRHdXSFByTHpfN2gw0gFoQVVfeXFMUFhJNlZNMGRTRENiWUNfa05kekxnWWlDdkZRTTExcDdQOW13LWczZV9sMTBWbFZaMFhIS0dha0thTTZkbkVSWnFCS2E1UzRqZExMVTZabmZFaE9EYVFkeWNjTGZoY3dVRFg?oc=5",
+      "dateShort": "31 Jan 2026",
+      "dateFull": "31 Januari 2026",
+      "timestamp": 1769846400,
+      "isoDate": "2026-01-31T16:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/study_group.jpg",
+      "summary": "Sorotan berita tempatan daripada Sinar Bestari (31 Januari 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada Sinar Bestari (31 Januari 2026) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Sinar Bestari &bull; Diterbitkan pada <strong>31 Januari 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Sinar Bestari):</strong> Sentuhan mahasiswa UNISEL ceriakan anak-anak OKU di PDK Sungai Buloh | Sinar Bestari Sinar Bestari</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Sinar Bestari.</p>"
+    },
+    {
+      "id": 15,
+      "title": "Mahasiswa UPM cipta aplikasi kenal pasti cafe tawar menu RM7 ke bawah",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWQ1cFJWWDdIT0NGVzAwMU92Q0tScC1fOXhqdDgzXzlRRy05RlpVZ1RxMV9pN0FLb2ViRkk0ZXh0MjFGRDlTZkxxdS13V2puOHRYdDlIWkdXb3pnTVd3MnpOS0Y0akVHNDlSTUp3VkpxR0pyWGpBcUR4OUN5OFZKYkMzanpQRU04SkhrU2Y0OFg1VVFfYzNSQUV3V3VIT2lQLWJCTDFMZFlIbU1BQmc?oc=5",
+      "dateShort": "28 Dis 2025",
+      "dateFull": "28 Disember 2025",
+      "timestamp": 1766908800,
+      "isoDate": "2025-12-28T16:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/selangor_shah_alam_night.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (28 Disember 2025) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (28 Disember 2025) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>28 Disember 2025</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Mahasiswa UPM cipta aplikasi kenal pasti cafe tawar menu RM7 ke bawah MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 16,
       "title": "Belanjawan Selangor 2026: Pelajar IPT anak Selangor dapat durian runtuh",
       "source": "Kosmo! Online",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDZwRnY2b2ttQl9mcFlPQmQtNjJIb3Vvbmx3M1V5aGNIcWJHamZlQl95OFBiRGIyUzNSWURBQUN6SWxtemZrd0ZEaEtONDVsS2tFZHpxcldsNkpnRV84ZVBPY2xVcFIzWFhVRU43MU80RU9CTkhPa2pDQldNWlloT0Y0VkhSRkRXQm83eEI2NFN4R0doT1pjNG8zU1Z2WVBNNHBUTHp0M0tZSUU?oc=5",
@@ -198,7 +366,28 @@
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh Kosmo! Online (14 November 2025) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Kosmo! Online &bull; Diterbitkan pada <strong>14 November 2025</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Kosmo! Online):</strong> Belanjawan Selangor 2026: Pelajar IPT anak Selangor dapat durian runtuh Kosmo Online</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Kosmo! Online.</p>"
     },
     {
-      "id": 9,
+      "id": 17,
+      "title": "Mahasiswa UKM santuni 74 pesakit kanser di Manila",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHB6Ym1tRTQ1clhGekh2MjN2UmhnM29DTWM1eVM4Rnk0MlZ6LWwyakNzb20zNTc1Y3hROTVzOEgxQ25DMDcybmRUelYtdUJzT2F1c3h6U2F3STRDZUJ6Tkg1aGJMYXJPc0pIM0Qtc1hJdFhrX2RUdWxkVGo3Vy1Md25lWG1LNmNlTnc1bVh1V1IxbFk?oc=5",
+      "dateShort": "06 Ogo 2025",
+      "dateFull": "06 Ogos 2025",
+      "timestamp": 1754463600,
+      "isoDate": "2025-08-06T15:00:00+08:00",
+      "isSelangor": true,
+      "isBantuan": false,
+      "category": "selangor",
+      "categories": [
+        "selangor",
+        "aktiviti"
+      ],
+      "badge": "Mahasiswa Selangor",
+      "image": "assets/images/study_group.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (06 Ogos 2025) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (06 Ogos 2025) mengenai perkembangan, aktiviti dan suara mahasiswa anak Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>06 Ogos 2025</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Mahasiswa UKM santuni 74 pesakit kanser di Manila MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 18,
       "title": "Yayasan Selangor salur biasiswa pendidikan lebih RM2 juta",
       "source": "Sinar Harian",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1FFTEZmSktqMFp4Z3FLOWp1eWdGa3NsQUItWWxEUWIwOWFONG9SSGZEak5mbWJqWDhyMnRCVzZzczM5YnBLUEswTzI3Q2IzUjdkMUJzWW04cHl3X1lEOWhuOWJnTmtJZVpUX0RqN0R3UkItWWJBaDlISjRWZEUtanhnWE11cFRyQ09CSTNVdktqV2Z4bDZGblpBMHFhSFJ2QVpuVW9aVDI5dEpnVjNlektmWnNVTUtaVVVnZWdR0gFcQVVfeXFMTTM5QlZtVjJ3T3FOeExxOXZrYmJHQkRYdDRWUGpEZnVBTWFWeVZBZ1BYOTM5NTd6OHItaVlkRzVEU0d5UXZsbzhPM2RHWkhBaXZPMFhPLWp5TlJ2X0I?oc=5",
@@ -219,14 +408,34 @@
       "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Mahasiswa &amp; Pengajian Tinggi Selangor</p>\n        <p>Laporan terkini oleh Sinar Harian (29 April 2025) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa Negeri Selangor.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Sinar Harian &bull; Diterbitkan pada <strong>29 April 2025</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Sinar Harian):</strong> Yayasan Selangor salur biasiswa pendidikan lebih RM2 juta | Sinar Harian Sinar Harian</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Sinar Harian.</p>"
     },
     {
-      "id": 10,
-      "title": "Prestasi pemimpin siswa sentiasa dinilai, manifesto jadi taruhan",
+      "id": 19,
+      "title": "GAMIS Desak Kerajaan Wajibkan Gaji Minimum Graduan RM2,500",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VoZDJwWThLeUN1RDM1bzNhdHZocEZDTUdJUmpFSFJ2REVIcTlBWUYwc05rUEEwSzNhLWIyVEVXdm1wTzhqQWhTdWpidGFrOVFVamhRcHBxekFhWWY4LVE3QzdadWZJSDJrY0FDX0hCZldtSmhCVGE5cUlFRjBqWXpRQWt4cVoxU210R1JnNDBXWHlSb193cGtscWRFQQ?oc=5",
+      "dateShort": "04 Dis 2026",
+      "dateFull": "04 Disember 2026",
+      "timestamp": 1796367951,
+      "isoDate": "2026-12-04T15:05:51+08:00",
+      "isSelangor": false,
+      "isBantuan": false,
+      "category": "aktiviti",
+      "categories": [
+        "aktiviti"
+      ],
+      "badge": "Kampus Malaysia",
+      "image": "assets/images/graduation.jpg",
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>04 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> GAMIS Desak Kerajaan Wajibkan Gaji Minimum Graduan RM2,500 MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+    },
+    {
+      "id": 20,
+      "title": "Impian bapa lihat anak berjubah konvokesyen tercapai di katil hospital",
       "source": "Utusan Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlZrd0hQaVF1SXlmMDVON2VZME9wYWJQNjU1NVBsZkYwYjF4M0VpWW5BTGYtcVZFTFZ6X29mQ2JkMEFWaTEzMTNNSmE1c2Y2OE9JcFhLQVgxU0xhVGVud2ZnMGhScjBKdG0zclFiRnFGeTJKSDItTlkxZ3hqYzN1bFpLSlplZTd6SS1CcGZoMnJOSnNfQkxjbFZOTzdoRFJXQ0NncWUzeXU5OW8?oc=5",
-      "dateShort": "02 Dis 2026",
-      "dateFull": "02 Disember 2026",
-      "timestamp": 1796164860,
-      "isoDate": "2026-12-02T06:41:00+08:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGRCc0t2SXBmaHpZeFd1YmtyUHJ6YVE0Njd0UEtiZHYyRUl1RkdaM1lBMWV0M0VTWmNCMHYxT2pIR2xrVmU4Wk02ZlNtNjU1aUYxSHpoMGdYWktwN0pham5OVEhJWnlWY1IzSk5aOXVDd1NrV0dfWE5ZNm5Fb2xWWFg3Si1iaTlNblFSY2FxMGVlNURMeVpGWkE4TXU3RWFpdE9TZGRfLUNvUHZWeGQtQ3RsYWw?oc=5",
+      "dateShort": "04 Dis 2026",
+      "dateFull": "04 Disember 2026",
+      "timestamp": 1796360280,
+      "isoDate": "2026-12-04T12:58:00+08:00",
       "isSelangor": false,
       "isBantuan": false,
       "category": "aktiviti",
@@ -235,18 +444,18 @@
       ],
       "badge": "Kampus Malaysia",
       "image": "assets/images/selangor_shah_alam_night.jpg",
-      "summary": "Sorotan berita tempatan daripada Utusan Malaysia (02 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Utusan Malaysia (02 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Utusan Malaysia &bull; Diterbitkan pada <strong>02 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Utusan Malaysia):</strong> Prestasi pemimpin siswa sentiasa dinilai, manifesto jadi taruhan Utusan Malaysia</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Utusan Malaysia.</p>"
+      "summary": "Sorotan berita tempatan daripada Utusan Malaysia (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Utusan Malaysia (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Utusan Malaysia &bull; Diterbitkan pada <strong>04 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Utusan Malaysia):</strong> Impian bapa lihat anak berjubah konvokesyen tercapai di katil hospital Utusan Malaysia</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Utusan Malaysia.</p>"
     },
     {
-      "id": 11,
-      "title": "RUU AUKU dibentang minggu ini, bolehkan mahasiswa tegur, kritik kerajaan tanpa tekanan",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV1d2RGQyQlVxUTI0NHlLRlMzLVE2QTNJZG9xdUpzcjJHcTZZYWJfcG0tMHMzcTh1eFViYnVIQmFiR0s1cHBmLUdpQUo1aEFlNHRza2ZTUmJzMnhGMWZvdHdxVGRESTFOemxUOVp0QVV0dk1OX2tDcmxhLWdNSTFVbGM4c1RXNTNBUVNYeDhRcmRwaE9PMENrMHdJaXhaa2FMSGswT09pVXpDeUpfN1ZvUWZLdWpaODFtZ2U0ZldVdy1xdUpVZFI3cHVjRnB0YUNY0gHDAUFVX3lxTFBVR0hNQm1QNzd0OFh3czJ4Y3NqYXhtbjY4T05Jc0JuRXdnVjZWZlVoQTdWemlYMnlIMW9GTTV0Zms4eUtQSlZsM1g0d2E3SzdWckJMY3ZxNTRMeTl3YUJBTVhlSV9rd09UazJjcGZxUllOd0xKa25ZOXNnOTBYeU1PUE40bXJqRE5vYXh4WllyQ3YwcDJ1akJudXcwTktkRG44ZEMyWnUyZEo5SGQ1NDR5QkY2R2tnblkxQlZ3SjNRQXlLbw?oc=5",
-      "dateShort": "30 Nov 2026",
-      "dateFull": "30 November 2026",
-      "timestamp": 1796035559,
-      "isoDate": "2026-11-30T18:45:59+08:00",
+      "id": 21,
+      "title": "MTDC, UiTM lancar CubeEats, perkasa keusahawanan mahasiswa",
+      "source": "MalaysiaGazette",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3dzSXFIMW5ja2MyNW1mNnptOXZqdy14cUE4TjM4US1sVlM2alM4OE5RQmdSZ0lVQmVfQzlYYzMxRjFFQ1loVjllR0w2VnlNcFdLZThmTW04aWpLZ2FrUE1KSE9hVkVhckpNbXVKaDZLNEhycDVOelFwdVV2ME5pX3U3aVRidU45QmprZTZfMVFQWS1tU0NHR0hUYnA?oc=5",
+      "dateShort": "04 Dis 2026",
+      "dateFull": "04 Disember 2026",
+      "timestamp": 1796359756,
+      "isoDate": "2026-12-04T12:49:16+08:00",
       "isSelangor": false,
       "isBantuan": false,
       "category": "aktiviti",
@@ -255,18 +464,18 @@
       ],
       "badge": "Kampus Malaysia",
       "image": "assets/images/campus_life.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>30 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> RUU AUKU dibentang minggu ini, bolehkan mahasiswa tegur, kritik kerajaan tanpa tekanan Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
+      "summary": "Sorotan berita tempatan daripada MalaysiaGazette (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada MalaysiaGazette (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>04 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> MTDC, UiTM lancar CubeEats, perkasa keusahawanan mahasiswa MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
     },
     {
-      "id": 12,
-      "title": "Kemahiran tambahan bantu graduan lebih bersedia hadapi dunia pekerjaan",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONjhjRzdPRDNQZTh0ajBZcnJPWUFWTEQydFlEa3RZdFhrQzV0eUpEYVdqVldhSC1ESE51SkVjeWlWQzdtcnNjSkNuZU03ejJ6YXhMU2t5N0lGMi1oM1FrZm1hOEVsVVg0aU9XbDNxOVNuYVg3R2k5bWZYNlp6Y3NkRjdJRkpBbVRyMFBhSW5xNFZ0dGE1R2RsanVJaDZXVVN3MmlOQ1VIYTRUSzVRNXpDcHYyZk55bUxnbmdobjNB0gHDAUFVX3lxTFBnOEhvS3hKVmlwYjZRNTNiVF9Na1ZzODFsbm1uSkRjWUdhZDI1aS1RelZjN1FlcHpBYVZWM0o1YV9hbVJNa08wbGJLQldnblF6N2NwMENnNjU5dDFVcVJyZzZETFZvZHlQYU9sTEczel9Ya1hVNmxlYmVsRFFxZXhxVGlKYTR0X19fel94aGkwODA0UXhuY0FtQm9NOVRMbGUtYnd4WnVuemxSUERjUFRlc0tIRXV1dXFwaTdXN3JRQktibw?oc=5",
-      "dateShort": "30 Nov 2026",
-      "dateFull": "30 November 2026",
-      "timestamp": 1796028150,
-      "isoDate": "2026-11-30T16:42:30+08:00",
+      "id": 22,
+      "title": "Hadir konvokesyen sendirian, graduan titiskan air mata lihat rakan disambut keluarga",
+      "source": "Sinar Harian",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEtwdVNObUItTExmWmJoTEdjUjV1QnNOWGpZRXpIYURLQkVHb1NHVGNyX0tpWVlBR2ttdmVUWl85YzdGeVN0U3U3R1lIRm9fbUVUNllZYWx3QXkxODlySlE5bmdTQVdvWGhtUlFnenNxVE1DWEc2SkNOb1c5X1lCTU5wcmNvWU9oQnFLQTN6SG5YQnA3M3kzNkV0ZVlySjlpSDRTNGgyTnY5SVMyQ3RhNnlBa2NfN3JrWDM5cDhXZV92ZWllVGlSYmlGWlYyVXhEb3RMUDRnbnJCcDVudTRn0gFcQVVfeXFMTUllZmlaTnBMVU9DZ3RpZ1QyV2sxdUNtTWdkb2wzU3hDRjlXS0F2MlI1czVtOHRHYTZtZ1hTOG9LcmVEaldEM0dEM2dmZURNUXRJNkYxS0haVGpGZFE?oc=5",
+      "dateShort": "04 Dis 2026",
+      "dateFull": "04 Disember 2026",
+      "timestamp": 1796340000,
+      "isoDate": "2026-12-04T07:20:00+08:00",
       "isSelangor": false,
       "isBantuan": false,
       "category": "aktiviti",
@@ -275,178 +484,18 @@
       ],
       "badge": "Kampus Malaysia",
       "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>30 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Kemahiran tambahan bantu graduan lebih bersedia hadapi dunia pekerjaan Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
+      "summary": "Sorotan berita tempatan daripada Sinar Harian (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Sinar Harian (04 Disember 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Sinar Harian &bull; Diterbitkan pada <strong>04 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Sinar Harian):</strong> Hadir konvokesyen sendirian, graduan titiskan air mata lihat rakan disambut keluarga | Sinar Harian Sinar Harian</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Sinar Harian.</p>"
     },
     {
-      "id": 13,
-      "title": "Belum sempat raikan konvokesyen kakak, adik pergi buat selamanya",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM05YOEZOeHJwb2prZDE5T0JNYWFQcElsbm5sbWVYZUExazAzVXpHVjI5Q2lsRjE1c2tuM2pVUE9YTDltRThQWVNITXNvSzNKTDZOZkFLX25zcEJXMmp2OF9vWTN2REJwVlNLNEI3end1Q2Q4cERwT3MxQmJPakdiQ0ZZN19RYU5mWDI4Y2s2d3ZubEN5SUY3SVdiblpWWEl1REc2ZmR2OTkxclZWQVdBNNIBtgFBVV95cUxQSkxwMEJLNndIaWRuay1GejFEaC1vOF9CLTZ2RzNLdVBfY2g4WDFib3lkeTY5SVRKR29qeTJPck0xQm5qa1g0T3BLZmJ1RG1TVTVTd3pkVl9aME9XYWxLSWFmTlFoNjJkMXI0NGxtNlhZQ1BBREtyUlA2WkpieHFLemtpdVFpTXJIWWtpbEtKZjVlcXFyVTlZLXNObEJEallqZjIzTjIzYWJYQnE1dFNpOTZEWUIzdw?oc=5",
-      "dateShort": "30 Nov 2026",
-      "dateFull": "30 November 2026",
-      "timestamp": 1796016155,
-      "isoDate": "2026-11-30T13:22:35+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>30 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Belum sempat raikan konvokesyen kakak, adik pergi buat selamanya Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
-    },
-    {
-      "id": 14,
-      "title": "Peruntukan RM8 bilion bantu maksimum kebolehpasaran graduan TVET",
-      "source": "Kosmo! Online",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGliOS1EMTRmbmFDdHV1dlFLM2ozSWswSk4xTkJiRlhCYS11ZHpxU1FyWGJTcy1NM3Bvam5hYXAyQWhjMVg1R2NQWHhWUXJ3ZUYwRXBtOHFDUXhWN1pFQmZPWjdEbVhkdU9FN08wQ3F3elJxNzZQUXp2M2MxRldIb256TkdLSFN0ckljNGtXMjJ3SkxDWGNOeW16WHZ5dlZVUGlF?oc=5",
-      "dateShort": "30 Nov 2026",
-      "dateFull": "30 November 2026",
-      "timestamp": 1796008200,
-      "isoDate": "2026-11-30T11:10:00+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Kosmo! Online (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Kosmo! Online (30 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Kosmo! Online &bull; Diterbitkan pada <strong>30 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Kosmo! Online):</strong> Peruntukan RM8 bilion bantu maksimum kebolehpasaran graduan TVET Kosmo Online</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Kosmo! Online.</p>"
-    },
-    {
-      "id": 15,
-      "title": "Daki bukit 2 jam demi temuduga, anak petani kini bergelar graduan UPSI",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNakw3OFV4akZiRENEdEVQOC1Kek8zYmZzd0x2Sy1JZnRuUFJOei04cUhnX250U013V0dQejRQV2FUQjg1Q3VSN3JqSlV4SUhKZjhac0o4dFF5LUc1LVUwV0FGZkQxSGk3MGdSa1ZQb3dqZ1BuanJtOGlhLXNCT1g2WnNpRFNBWEJRSURHZEZZMHI1anJId0s0MW82X2JZUE54ZHNoazBUS1NkUlVuLVRObzVPOV9rR3haMzlNSHgtZldKWHlyYVhwcXREVWpldHPSAcIBQVVfeXFMUHp6cEl2R1JLSUdxeW5LNlFudUZHRVFLMDVYaFdmQ3VkeUo0ZkEzdjBfSGs1MjFyV19lTk9Rd2NFR3pVaGVIVElHUWY3bE1PaV9Ha0owWDhGMHRxb1IxczMwY3dVOWloc3Q4bkFOZlJNMFFLLVAwNS16MFNiU1dFRVFYRmFjaTJLbGhocjZWVE5sYVNZOU9JVnVRaTZRb2x5U20yc19WRF9hSG5Fc2x6SDJSdk5SSjg1SU9JOTZRcmZubEE?oc=5",
-      "dateShort": "29 Nov 2026",
-      "dateFull": "29 November 2026",
-      "timestamp": 1795928897,
-      "isoDate": "2026-11-29T13:08:17+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (29 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (29 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>29 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Daki bukit 2 jam demi temuduga, anak petani kini bergelar graduan UPSI Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
-    },
-    {
-      "id": 16,
-      "title": "Graduan TVET Orang Asli diberi gaji premium - Ahmad Zahid",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUhvcGVza01GNU80WUluRGw1TTgwSU1OeDJHVkFUREhOcXRVVnJJS3QxelYyZEpIMjRFUlkzeHZ5SHJTeTRWZWlBNldsaUZQQmJKRmJ5TEFvaThlZG91SUdOY0t3VGluY2k2OUJuajBiZDdJb2Z5QmlDZUdub2IwLUxLWEdBYkF4SjZTRVNRWnVUWDRSWTdDOXl5NmJZZHVhSlMxSEFWTS1qd9IBrwFBVV95cUxNMHZXSzYxVXNPVlJqdjVXQnY1NERsRkxLdFQ2cUxqVXBmZHM3TEdGcFY2UkZEQkR1ZW5PWm9pX3EwYk9EUFNXYnF5WVJRODVBNTJBb2t5RFhSblViVjB4UDAwT285WXAxTXpyY1JSbWtobWJBQkhCb3B2cUhubVBIZ2YtNnNFdG9lbHFtVHBuU0YxNkdibHhkMjJKbWVIS3JBUTR5WVdQMm43NWlTbEV3?oc=5",
-      "dateShort": "28 Nov 2026",
-      "dateFull": "28 November 2026",
-      "timestamp": 1795863372,
-      "isoDate": "2026-11-28T18:56:12+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>28 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Graduan TVET Orang Asli diberi gaji premium - Ahmad Zahid Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
-    },
-    {
-      "id": 17,
-      "title": "Prof. Azhar ‘lahir’ lima graduan doktor falsafah",
-      "source": "Utusan Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUNoS3FyYllEQ0RicWJVbF9yWWNPR2ZVczJsUFE4OXl1UDItbU5ySE1zSVVVQy1CUHVISGMzNWQyNG02TUtyZ3k4UlAtbU1DWnEySmh4Rk5NTmt3QUR5THhmNWVrUjNUYzFKdjAyZ3VacFR5YWZRVUZGNVFSRUlXZFB0ems0YXd2RHJJamM5OG0?oc=5",
-      "dateShort": "28 Nov 2026",
-      "dateFull": "28 November 2026",
-      "timestamp": 1795830360,
-      "isoDate": "2026-11-28T09:46:00+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Utusan Malaysia (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Utusan Malaysia (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Utusan Malaysia &bull; Diterbitkan pada <strong>28 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Utusan Malaysia):</strong> Prof. Azhar ‘lahir’ lima graduan doktor falsafah Utusan Malaysia</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Utusan Malaysia.</p>"
-    },
-    {
-      "id": 18,
-      "title": "Jaga batas adab dalam majlis konvokesyen - ABIM",
-      "source": "Harian Metro",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFZ3TzNHS3N4U3piclZVdDd3RWp1aVVXMFBJMFI4LURHWnZTWXFkd1ROTkNZb0dCM2FTUGVvbG9IMzdRQ2lJTjZVMVQ1SE5peGNweGtodVF3ejV4bWE2TlFldW1rUlkya0hlamtMakk1VmVQWFFRcHRpTm5fRm43RFdTV3ZNN0hyZWZXZTV5T2RxX3pHRkQxZzBnel90b2J2S2ZCMTYyUU1Pd1BTdkQw0gGiAUFVX3lxTE9DX0F1Wlh1ODFqeGp4eEg4UDlPMzBlU3pYeE5ITERMdnBEckF4WW9kQzhYcWpFbmVPQzFBRklzWlozaTlzOG5lakZCRW1QUGFab1BrMDdFZWVFcFJfTkNuTGlURXBNUF9jSkR6Y1N6Mm9PQXlTOE04SGlwRkE1Tmh2ZmpiSDBTZkhRa2pjOEg4UVV6VDRPTFZwak9ISnFmTThCdw?oc=5",
-      "dateShort": "28 Nov 2026",
-      "dateFull": "28 November 2026",
-      "timestamp": 1795829897,
-      "isoDate": "2026-11-28T09:38:17+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/graduation.jpg",
-      "summary": "Sorotan berita tempatan daripada Harian Metro (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Harian Metro (28 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Harian Metro &bull; Diterbitkan pada <strong>28 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Harian Metro):</strong> Jaga batas adab dalam majlis konvokesyen - ABIM Harian Metro</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Harian Metro.</p>"
-    },
-    {
-      "id": 19,
-      "title": "Mahasiswa UiTM Archives",
-      "source": "Kosmo! Online",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wajkxTWV1bTl5WndsX183ZEFFZWpwNnJaS3lZZ3lnTGdMbzd5dEJXRWQxN3RDY00tcHBKa0xDbjhXTGpvSHl2bk9UcnVSRnBmdEFRaXBYcw?oc=5",
-      "dateShort": "26 Nov 2026",
-      "dateFull": "26 November 2026",
-      "timestamp": 1795682580,
-      "isoDate": "2026-11-26T16:43:00+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/study_group.jpg",
-      "summary": "Sorotan berita tempatan daripada Kosmo! Online (26 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Kosmo! Online (26 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Kosmo! Online &bull; Diterbitkan pada <strong>26 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Kosmo! Online):</strong> Mahasiswa UiTM Archives Kosmo Online</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Kosmo! Online.</p>"
-    },
-    {
-      "id": 20,
-      "title": "Mahasiswa UiTM dekati komuniti OKU menerusi aktiviti rekreasi inklusif",
-      "source": "Kosmo! Online",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0tnOGsyeW5lMFphcUpLcm9SZ0Y4dDAzaUVvTDh3SDJLRmdOVHlsejlxc05jdlRua3pTNUFfRnFnWm1iNmpkTlVrWEd5ZEs5aUp3dFhwZUZKUWt6aEs2dVozalBtODJEemtucmRZalFUVUFQM3JnSFlpbkZmbVlMR2JoTnZNc1c3TW9XaHZRSGprTG4yMG9mSlY3TjdVMmU4UEZoazc2cF9ZTUU?oc=5",
-      "dateShort": "26 Nov 2026",
-      "dateFull": "26 November 2026",
-      "timestamp": 1795682580,
-      "isoDate": "2026-11-26T16:43:00+08:00",
-      "isSelangor": false,
-      "isBantuan": false,
-      "category": "aktiviti",
-      "categories": [
-        "aktiviti"
-      ],
-      "badge": "Kampus Malaysia",
-      "image": "assets/images/study_group.jpg",
-      "summary": "Sorotan berita tempatan daripada Kosmo! Online (26 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Sorotan berita tempatan daripada Kosmo! Online (26 November 2026) mengenai perkembangan, aktiviti dan suara mahasiswa di institusi pengajian tinggi.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Kosmo! Online &bull; Diterbitkan pada <strong>26 November 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Kosmo! Online):</strong> Mahasiswa UiTM dekati komuniti OKU menerusi aktiviti rekreasi inklusif Kosmo Online</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Kosmo! Online.</p>"
-    },
-    {
-      "id": 21,
-      "title": "Uqail Syahmi terima biasiswa prestij YTP Mara ke universiti terbaik dunia",
-      "source": "MalaysiaGazette",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdHlSczc1UF9HQ1BrY29SRV9vZlBZaWJ0QXZBMTRGYUgwdnZCMmRIVUJRdzZrSENSeVlDQ3JXa3dPR3BiWFpudGU4NXdrbEFXSTNnS2RQQXh4VjMyR2htTDdNVTVIRk5xWU5DWUV6Ulp3aE9waXp2MFhTYXdXc3FhaEk1U2ZDd3lXWDJOYVVPRDJaWGZHNE5BNVhnU2dnSnBHdzVwZlNnQUxyRWI2VnhBTTcyYw?oc=5",
-      "dateShort": "05 Jul 2026",
-      "dateFull": "05 Julai 2026",
-      "timestamp": 1783234800,
-      "isoDate": "2026-07-05T15:00:00+08:00",
+      "id": 23,
+      "title": "Malaysia sedia tawar biasiswa TVET kepada pelajar Palestin",
+      "source": "Berita Harian",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3pLalo4Y2ZLWUxFM2pvcWllRWpranhuYlE2OGkxMl9WMmRXWmhUTnZxN2NMbmFoNDNUWEhTRVZCbzhQdlBVbDk5N1N6Zm1fR1lIcjIwM2xaSWRRQ05RYVU5VjBtbXJxVmNMV25nMFZPcXJaVUdVSW9xS1VrR3BvS0dzX05VNWliZ1g2YjBFZkhHaDVBYXBvWXV3Sl9WQWhqSmNqd05xSVRUYXo5UkFhMFZmek9VTlg50gG-AUFVX3lxTE5MNV9uUk5uZXJSVmwzNF8xYUVkZmJ1WHVCRXc1elJHWDUxc2twZUp4MmFGUjlXZXVWOXgyTndEY0MxLUJZY0FscWFYelJNck1hanFvUTAzWGRfRTd4TWNNSk1rRFlzdHJuc2NvN0lBMV9jZjliX3JSc0ZjamhLSmJQdVl5eHd6WG9KLWpfcDh1MWFzWWR5R0NaN1F2elhEVHhzVGQtc3pERGpDalE3MjZ0Z0VsUlhzdWlJRkx2dFE?oc=5",
+      "dateShort": "03 Dis 2026",
+      "dateFull": "03 Disember 2026",
+      "timestamp": 1796313187,
+      "isoDate": "2026-12-03T23:53:07+08:00",
       "isSelangor": false,
       "isBantuan": true,
       "category": "bantuan",
@@ -455,8 +504,8 @@
       ],
       "badge": "Bantuan & Biasiswa",
       "image": "assets/images/graduation.jpg",
-      "summary": "Laporan terkini oleh MalaysiaGazette (05 Julai 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa di IPT Malaysia.",
-      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Laporan terkini oleh MalaysiaGazette (05 Julai 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa di IPT Malaysia.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> MalaysiaGazette &bull; Diterbitkan pada <strong>05 Julai 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (MalaysiaGazette):</strong> Uqail Syahmi terima biasiswa prestij YTP Mara ke universiti terbaik dunia MalaysiaGazette</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi MalaysiaGazette.</p>"
+      "summary": "Laporan terkini oleh Berita Harian (03 Disember 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa di IPT Malaysia.",
+      "bodyHtml": "<div class=\"p-4 rounded-2xl bg-red-50/70 border border-red-200/80 text-xs sm:text-sm text-slate-800 space-y-1.5\">\n        <p class=\"font-bold text-red-800 uppercase tracking-wider text-[11px]\">Ringkasan Berita Tempatan &bull; Pendidikan Tinggi &amp; Siswa Malaysia</p>\n        <p>Laporan terkini oleh Berita Harian (03 Disember 2026) berhubung skim bantuan kewangan, biasiswa atau inisiatif kebajikan mahasiswa di IPT Malaysia.</p>\n      </div>\n      <p><strong>Sumber Media Rasmi:</strong> Berita Harian &bull; Diterbitkan pada <strong>03 Disember 2026</strong>.</p>\n      <p class=\"p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600\"><strong>Petikan Suapan Media (Berita Harian):</strong> Malaysia sedia tawar biasiswa TVET kepada pelajar Palestin Berita Harian</p>\n      <p>Pautan berita ini disegerakkan secara automatik ke Portal PERMAS Nasional bagi memudahkan mahasiswa anak Selangor mengikuti dasar pendidikan negeri, pembukaan biasiswa, serta perkembangan semasa kampus seluruh negara.</p>\n      <p class=\"text-xs text-slate-500\">Klik butang <strong>&ldquo;Baca Artikel Penuh di Portal Asal&rdquo;</strong> di bawah untuk membuka laporan lengkap terus di laman web rasmi Berita Harian.</p>"
     }
   ]
 }
