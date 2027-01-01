@@ -845,13 +845,14 @@ html.dark-mode .nav-tab-item {
   color: #CBD5E1;
   font-weight: 600;
   letter-spacing: 0.01em;
-  padding: 0 0.68rem;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
 }
 
 @media (min-width: 1024px) and (max-width: 1279px) {
   html.dark-mode .nav-tab-item {
-    padding: 0 0.46rem;
-    font-size: 0.72rem;
+    padding: 0 0.36rem;
+    font-size: 0.7rem;
   }
 }
 
