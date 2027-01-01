@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth dark-mode">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Pentadbiran &amp; Pendaftaran Anak Selangor | PERMAS Nasional</title>
+  <meta name="description" content="Portal rasmi pentadbiran PERMAS Nasional (Admin, Presiden, Majlis Tertinggi, YDP Cawangan), pendaftaran pangkalan data Anak Selangor, dan pengurusan Kertas Kerja Kolaborasi.">
+  <link rel="icon" type="image/png" href="assets/logo-transparent.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#991B1B',
+              redDark: '#7F1D1D',
+              redLight: '#FEF2F2',
+              gold: '#D97706',
+              goldLight: '#FEF3C7',
+              dark: '#0F172A',
+              slate: '#1E293B',
+              border: '#E2E8F0',
+              bgLight: '#F8FAFC'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            heading: ['"Outfit"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/custom.css?v=20">
+  <style>
+    .portal-input {
+      width: 100%;
+      padding: 0.65rem 0.9rem;
+      border-radius: 0.75rem;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(15, 23, 42, 0.75);
+      color: #F8FAFC;
+      font-size: 0.875rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .portal-input:focus {
+      outline: none;
+      border-color: #D97706;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+    }
+    .portal-input::placeholder { color: #64748B; }
+    .portal-input option { background: #0F172A; color: #F8FAFC; }
+    .portal-card {
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(16px);
+    }
+    .tab-pill {
+      transition: all 0.2s ease;
+    }
+    .tab-pill.active {
+      background: linear-gradient(135deg, #991B1B 0%, #B91C1C 100%);
+      color: #FFFFFF;
+      border-color: rgba(251, 191, 36, 0.45);
+      box-shadow: 0 6px 20px rgba(153, 27, 27, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-red-800 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Top Selangor Dual Ribbon Accent -->
+  <div class="selangor-ribbon"></div>
+
+  <!-- ========================================================
+       MAIN EXECUTIVE NAVBAR
+  ======================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-[72px] gap-2">
+        <a href="index.html?v=8" class="flex items-center gap-2.5 shrink-0 py-1 group">
+          <img src="assets/logo-transparent.png" alt="PERMAS Logo" class="h-10 sm:h-11 w-auto object-contain transition-transform group-hover:scale-105">
+          <div class="flex flex-col text-left">
+            <div class="flex items-center gap-1 font-heading font-black text-lg sm:text-xl tracking-tight text-slate-900 leading-tight">
+              <span>PERMAS</span>
+              <span class="text-red-700">NASIONAL</span>
+            </div>
+            <span class="text-[10px] sm:text-[11px] uppercase font-bold tracking-wider text-slate-500 leading-tight">
+              Persatuan Mahasiswa Selangor
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center h-[72px]">
+          <a href="index.html?v=8" class="nav-tab-item">Laman Utama</a>
+          <a href="inisiatif.html?v=8" class="nav-tab-item">Inisiatif Bantuan</a>
+          <a href="kampus.html?v=8" class="nav-tab-item">Peta &amp; 20 UA</a>
+          <a href="takwim.html?v=8" class="nav-tab-item">Takwim 2026</a>
+          <a href="warta.html?v=1" class="nav-tab-item">Warta PERMAS</a>
+          <a href="kepimpinan.html?v=8" class="nav-tab-item">Kepimpinan</a>
+          <a href="aduan.html?v=8" class="nav-tab-item">Meja E-Aduan</a>
+          <a href="pentadbiran.html" class="nav-tab-item active">Pentadbiran</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-2 shrink-0">
+          <a href="aduan.html?v=8" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-red-700 hover:bg-red-800 text-white text-xs font-bold transition shadow-xs whitespace-nowrap">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-300 animate-ping"></span>
+            <span>Salur Aduan &amp; SOS</span>
+          </a>
+        </div>
+
+        <button onclick="document.getElementById('mobile-nav').classList.toggle('hidden')" class="lg:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition" aria-label="Buka Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-1.5 text-left shadow-lg">
+      <a href="index.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Laman Utama</a>
+      <a href="inisiatif.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Info Inisiatif Bantuan</a>
+      <a href="kampus.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Direktori 20 UA &amp; Peta Lokasi</a>
+      <a href="takwim.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Takwim Program 2026</a>
+      <a href="warta.html?v=1" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Warta Digital PERMAS</a>
+      <a href="kepimpinan.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Barisan Kepimpinan PERMAS</a>
+      <a href="aduan.html?v=8" class="block py-2.5 px-3.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Meja E-Aduan &amp; SOS</a>
+      <a href="pentadbiran.html" class="block py-2.5 px-3.5 rounded-lg text-sm font-bold bg-red-50 text-red-700">Portal Pentadbiran &amp; Anak Selangor</a>
+    </div>
+  </header>
+
+  <!-- Toast Notification -->
+  <div id="portal-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-md px-4 py-3 rounded-xl shadow-2xl border text-sm font-semibold transition-all"></div>
+
+  <!-- ========================================================
+       MAIN CONTENT CONTAINER
+  ======================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+    <!-- ======================================================
+         1. UNAUTHENTICATED VIEW (LOGIN / DAFTAR ANAK SELANGOR / AKTIF JEMPUTAN)
+    ====================================================== -->
+    <section id="auth-view" class="space-y-8">
+      <!-- Hero Banner -->
+      <div class="relative overflow-hidden rounded-3xl border border-amber-500/20 bg-gradient-to-br from-slate-900 via-red-950/50 to-slate-900 p-6 sm:p-10 shadow-2xl">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold tracking-wider uppercase">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+              Hab Tadbir Urus &amp; Pangkalan Data Rasmi PERMAS
+            </span>
+            <h1 class="font-heading text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+              Portal Pentadbiran &amp; Pendaftaran <span class="text-amber-400">Anak Selangor</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Platform bersepadu untuk <strong class="text-white">Pentadbir, Presiden, Majlis Tertinggi, YDP Cawangan</strong> (akses jemputan sahaja) serta pendaftaran rasmi <strong class="text-amber-300">Mahasiswa Anak Selangor</strong> dengan pengesahan terus oleh cawangan kampus.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 text-xs shrink-0">
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-700/60 p-3.5">
+              <div class="text-amber-400 font-bold mb-1">Akses Pentadbiran</div>
+              <div class="text-slate-300">Jemputan eksklusif oleh Admin sahaja (Admin, Presiden, MT, YDP).</div>
+            </div>
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-700/60 p-3.5">
+              <div class="text-emerald-400 font-bold mb-1">Anak Selangor</div>
+              <div class="text-slate-300">Daftar akaun sendiri &rarr; Disahkan oleh YDP Cawangan kampus anda.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Auth Tabs Switcher -->
+      <div class="flex flex-wrap gap-2 justify-center">
+        <button id="auth-tab-login" onclick="switchAuthTab('login')" class="tab-pill active px-5 py-2.5 rounded-xl border border-slate-700 text-sm font-bold text-slate-200 cursor-pointer">
+          Log Masuk Akaun
+        </button>
+        <button id="auth-tab-register" onclick="switchAuthTab('register')" class="tab-pill px-5 py-2.5 rounded-xl border border-slate-700 bg-slate-900/70 text-sm font-bold text-slate-200 hover:bg-slate-800 cursor-pointer">
+          Daftar Anak Selangor (Pelajar)
+        </button>
+        <button id="auth-tab-invite" onclick="switchAuthTab('invite')" class="tab-pill px-5 py-2.5 rounded-xl border border-slate-700 bg-slate-900/70 text-sm font-bold text-slate-200 hover:bg-slate-800 cursor-pointer">
+          Aktifkan Jemputan Pentadbiran
+        </button>
+      </div>
+
+      <!-- TAB 1: LOGIN FORM -->
+      <div id="auth-panel-login" class="max-w-lg mx-auto portal-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <div class="mb-6">
+          <h2 class="font-heading text-xl font-black text-white">Log Masuk Portal</h2>
+          <p class="text-xs text-slate-400 mt-1">Gunakan emel dan kata laluan bagi akaun Admin, Presiden, Majlis Tertinggi, YDP Cawangan, atau Mahasiswa Anak Selangor.</p>
+        </div>
+        <form id="login-form" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Alamat Emel</label>
+            <input type="email" id="login-email" required placeholder="contoh@permas.org.my" class="portal-input">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Kata Laluan</label>
+            <input type="password" id="login-password" required placeholder="Masukkan kata laluan anda" class="portal-input">
+          </div>
+          <div id="login-error" class="hidden rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 text-xs px-3.5 py-2.5"></div>
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-red-700 to-red-800 hover:from-red-600 hover:to-red-700 text-white font-bold text-sm shadow-lg transition cursor-pointer">
+            Log Masuk Sekarang
+          </button>
+        </form>
+        <div class="mt-6 pt-5 border-t border-slate-800 text-xs text-slate-400 space-y-1.5">
+          <p><strong class="text-amber-400">Anak Selangor baharu?</strong> Klik tab <button type="button" onclick="switchAuthTab('register')" class="text-amber-300 underline font-semibold cursor-pointer">Daftar Anak Selangor</button> untuk mendaftar data pelajar anda.</p>
+          <p><strong class="text-slate-200">Terima pautan jemputan daripada Admin?</strong> Klik tab <button type="button" onclick="switchAuthTab('invite')" class="text-amber-300 underline font-semibold cursor-pointer">Aktifkan Jemputan Pentadbiran</button>.</p>
+        </div>
+      </div>
+
+      <!-- TAB 2: PUBLIC STUDENT REGISTRATION (ANAK SELANGOR) -->
+      <div id="auth-panel-register" class="hidden max-w-3xl mx-auto portal-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <div class="mb-6 pb-4 border-b border-slate-800">
+          <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-2">Pendaftaran Awam Mahasiswa Anak Selangor</span>
+          <h2 class="font-heading text-xl sm:text-2xl font-black text-white">Borang Pendaftaran Data Anak Selangor</h2>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">
+            Selepas mendaftar, maklumat anda akan dihantar sebagai <strong class="text-amber-300">permohonan pengesahan kepada YDP Cawangan</strong> universiti yang anda pilih. Anda boleh log masuk pada bila-bila masa untuk menyemak status kelulusan &amp; mengemaskini profil.
+          </p>
+        </div>
+        <form id="register-student-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Nama Penuh (Seperti Dalam Kad Pengenalan) *</label>
+              <input type="text" id="reg-fullname" required placeholder="Contoh: Muhammad Aiman bin Roslan" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Alamat Emel (Untuk Log Masuk) *</label>
+              <input type="email" id="reg-email" required placeholder="aiman@siswa.ukm.edu.my" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Kata Laluan Akaun (Min. 6 aksara) *</label>
+              <input type="password" id="reg-password" required minlength="6" placeholder="Cipta kata laluan anda" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">No. Kad Pengenalan (IC) *</label>
+              <input type="text" id="reg-ic" required placeholder="040512-10-XXXX" class="portal-input font-mono">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">No. Telefon (WhatsApp Aktif) *</label>
+              <input type="tel" id="reg-phone" required placeholder="01X-XXXXXXX" class="portal-input font-mono">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Daerah Asal di Selangor *</label>
+              <select id="reg-daerah" required class="portal-input">
+                <option value="">-- Pilih Daerah Selangor --</option>
+                <option value="Petaling">Petaling</option>
+                <option value="Hulu Langat">Hulu Langat</option>
+                <option value="Klang">Klang</option>
+                <option value="Gombak">Gombak</option>
+                <option value="Kuala Langat">Kuala Langat</option>
+                <option value="Sepang">Sepang</option>
+                <option value="Kuala Selangor">Kuala Selangor</option>
+                <option value="Hulu Selangor">Hulu Selangor</option>
+                <option value="Sabak Bernam">Sabak Bernam</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Cawangan PERMAS / Universiti *</label>
+              <select id="reg-branch" required class="portal-input"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">No. Matrik Pelajar *</label>
+              <input type="text" id="reg-matric" required placeholder="Contoh: A192834" class="portal-input font-mono uppercase">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Peringkat Pengajian *</label>
+              <select id="reg-level" required class="portal-input">
+                <option value="">-- Pilih Peringkat --</option>
+                <option value="Asasi / Matrikulasi">Asasi / Matrikulasi</option>
+                <option value="Diploma">Diploma</option>
+                <option value="Ijazah Sarjana Muda">Ijazah Sarjana Muda</option>
+                <option value="Sarjana (Master)">Sarjana (Master)</option>
+                <option value="Doktor Falsafah (PhD)">Doktor Falsafah (PhD)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Fakulti / Pusat Pengajian *</label>
+              <input type="text" id="reg-faculty" required placeholder="Contoh: Fakulti Teknologi &amp; Sains Maklumat" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Program / Kursus *</label>
+              <input type="text" id="reg-course" required placeholder="Contoh: Kejuruteraan Perisian" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Tahun Pengajian Semasa *</label>
+              <select id="reg-year" required class="portal-input">
+                <option value="">-- Pilih Tahun --</option>
+                <option value="Tahun 1">Tahun 1</option>
+                <option value="Tahun 2">Tahun 2</option>
+                <option value="Tahun 3">Tahun 3</option>
+                <option value="Tahun 4">Tahun 4</option>
+                <option value="Tahun 5 / Akhir">Tahun 5 / Akhir</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Kolej Kediaman / Alamat Semasa</label>
+              <input type="text" id="reg-address" placeholder="Contoh: Kolej Pendeta Za'ba / Seksyen 7" class="portal-input">
+            </div>
+          </div>
+          <div id="register-error" class="hidden rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 text-xs px-3.5 py-2.5"></div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 text-white font-bold text-sm shadow-lg transition cursor-pointer">
+            Daftar &amp; Hantar Permohonan Pengesahan ke Cawangan
+          </button>
+        </form>
+      </div>
+
+      <!-- TAB 3: INVITE-ONLY ACTIVATION (ADMIN / PRESIDEN / MT / YDP) -->
+      <div id="auth-panel-invite" class="hidden max-w-xl mx-auto portal-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <div class="mb-6 pb-4 border-b border-slate-800">
+          <span class="inline-block px-2.5 py-1 rounded-md bg-amber-500/15 text-amber-300 text-[11px] font-bold uppercase tracking-wider mb-2">Akses Jemputan Sahaja</span>
+          <h2 class="font-heading text-xl font-black text-white">Aktifkan Akaun Pentadbiran</h2>
+          <p class="text-xs text-slate-400 mt-1">Masukkan kod jemputan yang dijana oleh Pentadbir (Admin) PERMAS untuk mengaktifkan akaun Presiden, Majlis Tertinggi, YDP Cawangan, atau Admin.</p>
+        </div>
+
+        <div class="flex gap-2 mb-5">
+          <input type="text" id="inv-code-input" placeholder="INV-PMS-XXXXXXXX" class="portal-input font-mono uppercase">
+          <button type="button" onclick="verifyInviteCode()" class="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs whitespace-nowrap cursor-pointer">
+            Semak Kod
+          </button>
+        </div>
+
+        <div id="inv-preview-box" class="hidden rounded-2xl bg-amber-500/10 border border-amber-400/30 p-4 mb-5 text-xs space-y-1.5">
+          <div class="font-bold text-amber-300 text-sm" id="inv-preview-role"></div>
+          <div class="text-slate-200" id="inv-preview-meta"></div>
+        </div>
+
+        <div id="inv-error" class="hidden rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 text-xs px-3.5 py-2.5 mb-4"></div>
+
+        <form id="accept-invite-form" class="hidden space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Nama Penuh *</label>
+            <input type="text" id="inv-fullname" required placeholder="Nama penuh anda" class="portal-input">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Alamat Emel Rasmi *</label>
+            <input type="email" id="inv-email" required placeholder="emel@permas.org.my" class="portal-input">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Cipta Kata Laluan (Min. 6 aksara) *</label>
+            <input type="password" id="inv-password" required minlength="6" placeholder="Kata laluan selamat anda" class="portal-input">
+          </div>
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-black text-sm shadow-lg transition cursor-pointer">
+            Aktifkan Akaun &amp; Log Masuk
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         2. AUTHENTICATED WORKSPACE (ROLE-AWARE)
+    ====================================================== -->
+    <section id="app-view" class="hidden space-y-6">
+
+      <!-- Top User Identity & Action Bar -->
+      <div class="portal-card rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div id="user-avatar" class="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-700 to-amber-600 flex items-center justify-center font-heading font-black text-lg text-white shrink-0">
+            P
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 id="user-name" class="font-heading font-black text-lg text-white leading-tight">-</h2>
+              <span id="user-role-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider"></span>
+            </div>
+            <p id="user-subtitle" class="text-xs text-slate-400 mt-0.5"></p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="openChangePasswordModal()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-200 transition cursor-pointer">
+            Tukar Kata Laluan
+          </button>
+          <button onclick="handleLogout()" class="px-3.5 py-2 rounded-xl bg-red-900/60 hover:bg-red-800 border border-red-500/40 text-xs font-bold text-red-100 transition cursor-pointer">
+            Log Keluar
+          </button>
+        </div>
+      </div>
+
+      <!-- ====================================================
+           2A. PELAJAR (ANAK SELANGOR) PORTAL VIEW
+      ==================================================== -->
+      <div id="student-workspace" class="hidden space-y-6">
+        <!-- Status Banner -->
+        <div id="student-status-banner" class="rounded-2xl p-5 border"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Digital Member Card -->
+          <div class="portal-card rounded-3xl p-6 space-y-4 bg-gradient-to-br from-red-950/70 via-slate-900 to-slate-950 border-amber-500/25">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Kad Data Anak Selangor</span>
+              <span id="card-status-pill" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase"></span>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400">Kod Keahlian</div>
+              <div id="card-member-code" class="font-mono text-lg font-black text-amber-300 tracking-wider mt-0.5">-</div>
+            </div>
+            <div class="space-y-2 pt-3 border-t border-slate-800 text-xs">
+              <div class="flex justify-between gap-2"><span class="text-slate-400">Nama</span><span id="card-name" class="text-white font-semibold text-right">-</span></div>
+              <div class="flex justify-between gap-2"><span class="text-slate-400">No. Matrik</span><span id="card-matric" class="text-white font-mono text-right">-</span></div>
+              <div class="flex justify-between gap-2"><span class="text-slate-400">Cawangan</span><span id="card-branch" class="text-amber-200 font-semibold text-right">-</span></div>
+              <div class="flex justify-between gap-2"><span class="text-slate-400">Daerah Asal</span><span id="card-daerah" class="text-white text-right">-</span></div>
+              <div class="flex justify-between gap-2"><span class="text-slate-400">Disahkan Oleh</span><span id="card-reviewer" class="text-emerald-300 text-right">-</span></div>
+            </div>
+          </div>
+
+          <!-- Update Profile Form -->
+          <div class="lg:col-span-2 portal-card rounded-3xl p-6">
+            <h3 class="font-heading text-lg font-black text-white mb-1">Kemaskini Profil Anak Selangor</h3>
+            <p class="text-xs text-slate-400 mb-5">Pastikan maklumat kampus dan nombor matrik anda tepat. Jika anda menukar cawangan atau memohon semula selepas ditolak, status akan dihantar semula kepada YDP Cawangan untuk pengesahan.</p>
+            <form id="student-update-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold text-slate-300 mb-1">Nama Penuh *</label>
+                <input type="text" id="prof-fullname" required class="portal-input">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">No. Matrik *</label>
+                <input type="text" id="prof-matric" required class="portal-input font-mono uppercase">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">No. Telefon *</label>
+                <input type="tel" id="prof-phone" required class="portal-input font-mono">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Daerah Asal Selangor *</label>
+                <select id="prof-daerah" required class="portal-input">
+                  <option value="Petaling">Petaling</option>
+                  <option value="Hulu Langat">Hulu Langat</option>
+                  <option value="Klang">Klang</option>
+                  <option value="Gombak">Gombak</option>
+                  <option value="Kuala Langat">Kuala Langat</option>
+                  <option value="Sepang">Sepang</option>
+                  <option value="Kuala Selangor">Kuala Selangor</option>
+                  <option value="Hulu Selangor">Hulu Selangor</option>
+                  <option value="Sabak Bernam">Sabak Bernam</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Cawangan PERMAS / Universiti *</label>
+                <select id="prof-branch" required class="portal-input"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Fakulti *</label>
+                <input type="text" id="prof-faculty" required class="portal-input">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Kursus / Program *</label>
+                <input type="text" id="prof-course" required class="portal-input">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Peringkat Pengajian *</label>
+                <select id="prof-level" required class="portal-input">
+                  <option value="Asasi / Matrikulasi">Asasi / Matrikulasi</option>
+                  <option value="Diploma">Diploma</option>
+                  <option value="Ijazah Sarjana Muda">Ijazah Sarjana Muda</option>
+                  <option value="Sarjana (Master)">Sarjana (Master)</option>
+                  <option value="Doktor Falsafah (PhD)">Doktor Falsafah (PhD)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Tahun Pengajian *</label>
+                <select id="prof-year" required class="portal-input">
+                  <option value="Tahun 1">Tahun 1</option>
+                  <option value="Tahun 2">Tahun 2</option>
+                  <option value="Tahun 3">Tahun 3</option>
+                  <option value="Tahun 4">Tahun 4</option>
+                  <option value="Tahun 5 / Akhir">Tahun 5 / Akhir</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-bold text-slate-300 mb-1">Kolej Kediaman / Alamat Semasa</label>
+                <input type="text" id="prof-address" class="portal-input">
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs shadow-lg transition cursor-pointer">
+                  Simpan Kemaskini Profil
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====================================================
+           2B. ADMIN / PRESIDEN / MT / YDP WORKSPACE
+      ==================================================== -->
+      <div id="admin-workspace" class="hidden space-y-6">
+        <!-- KPI Cards -->
+        <div id="admin-kpi-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+        <!-- Workspace Tabs -->
+        <div class="flex flex-wrap gap-2 border-b border-slate-800 pb-3">
+          <button id="ws-tab-overview" onclick="switchWorkspaceTab('overview')" class="tab-pill active px-4 py-2 rounded-xl border border-slate-700 text-xs sm:text-sm font-bold text-slate-200 cursor-pointer">
+            Ringkasan &amp; Statistik
+          </button>
+          <button id="ws-tab-students" onclick="switchWorkspaceTab('students')" class="tab-pill px-4 py-2 rounded-xl border border-slate-700 bg-slate-900/70 text-xs sm:text-sm font-bold text-slate-200 hover:bg-slate-800 cursor-pointer">
+            Data &amp; Pengesahan Anak Selangor
+          </button>
+          <button id="ws-tab-proposals" onclick="switchWorkspaceTab('proposals')" class="tab-pill px-4 py-2 rounded-xl border border-slate-700 bg-slate-900/70 text-xs sm:text-sm font-bold text-slate-200 hover:bg-slate-800 cursor-pointer">
+            Kertas Kerja Kolaborasi
+          </button>
+          <button id="ws-tab-invites" onclick="switchWorkspaceTab('invites')" class="hidden tab-pill px-4 py-2 rounded-xl border border-amber-500/40 bg-amber-500/10 text-xs sm:text-sm font-bold text-amber-300 hover:bg-amber-500/20 cursor-pointer">
+            Jemputan &amp; Akaun (Admin)
+          </button>
+        </div>
+
+        <!-- PANEL 1: OVERVIEW -->
+        <div id="ws-panel-overview" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="portal-card rounded-2xl p-5">
+            <h3 class="font-heading font-bold text-base text-white mb-4">Taburan Anak Selangor Mengikut Daerah Asal</h3>
+            <div id="overview-daerah-list" class="space-y-3 text-xs"></div>
+          </div>
+          <div class="portal-card rounded-2xl p-5">
+            <h3 id="overview-right-title" class="font-heading font-bold text-base text-white mb-4">Pecahan Mengikut Cawangan / IPT</h3>
+            <div id="overview-branch-list" class="space-y-3 text-xs"></div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: STUDENTS (ANAK SELANGOR DATABASE & APPROVAL) -->
+        <div id="ws-panel-students" class="hidden space-y-4">
+          <div class="portal-card rounded-2xl p-4 flex flex-col md:flex-row gap-3 md:items-center md:justify-between">
+            <div class="flex flex-wrap gap-2 flex-1">
+              <input type="text" id="filter-student-q" oninput="loadStudents()" placeholder="Cari nama, IC, matrik, daerah..." class="portal-input md:max-w-xs">
+              <select id="filter-student-status" onchange="loadStudents()" class="portal-input w-auto">
+                <option value="">Semua Status</option>
+                <option value="pending">Menunggu Pengesahan</option>
+                <option value="approved">Disahkan</option>
+                <option value="rejected">Ditolak</option>
+              </select>
+              <select id="filter-student-branch" onchange="loadStudents()" class="portal-input w-auto hidden"></select>
+            </div>
+            <button onclick="exportStudentsCsv()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs whitespace-nowrap transition cursor-pointer">
+              Eksport Data CSV
+            </button>
+          </div>
+          <div id="students-list-container" class="space-y-3"></div>
+        </div>
+
+        <!-- PANEL 3: PROPOSALS (KERTAS KERJA KOLABORASI) -->
+        <div id="ws-panel-proposals" class="hidden space-y-4">
+          <div class="portal-card rounded-2xl p-4 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+            <div class="flex flex-wrap items-center gap-3">
+              <select id="filter-proposal-status" onchange="loadProposals()" class="portal-input w-auto">
+                <option value="">Semua Status Kertas Kerja</option>
+                <option value="pending">Menunggu Keputusan Presiden</option>
+                <option value="approved">Diluluskan</option>
+                <option value="rejected">Ditolak</option>
+              </select>
+              <span id="proposal-role-note" class="text-xs text-slate-400"></span>
+            </div>
+            <button id="btn-new-proposal" onclick="openNewProposalModal()" class="hidden px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-black text-xs whitespace-nowrap shadow-lg transition cursor-pointer">
+              + Hantar Kertas Kerja Kolaborasi
+            </button>
+          </div>
+          <div id="proposals-list-container" class="space-y-4"></div>
+        </div>
+
+        <!-- PANEL 4: INVITES & USERS (ADMIN ONLY) -->
+        <div id="ws-panel-invites" class="hidden space-y-6">
+          <div class="portal-card rounded-2xl p-5 sm:p-6">
+            <h3 class="font-heading font-black text-lg text-white mb-1">Jana Jemputan Akaun Pentadbiran Baharu</h3>
+            <p class="text-xs text-slate-400 mb-4">Hanya anda (Admin) boleh menjana kod/pautan jemputan untuk Presiden, Majlis Tertinggi PERMAS, YDP Cawangan, atau Admin tambahan.</p>
+            <form id="create-invite-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Peranan (Role) *</label>
+                <select id="new-inv-role" required onchange="toggleInviteBranchField()" class="portal-input">
+                  <option value="ydp">YDP Cawangan</option>
+                  <option value="mt">Majlis Tertinggi PERMAS</option>
+                  <option value="presiden">Presiden PERMAS Nasional</option>
+                  <option value="admin">Admin Sistem</option>
+                </select>
+              </div>
+              <div id="new-inv-branch-wrap">
+                <label class="block text-xs font-bold text-slate-300 mb-1">Cawangan / IPT (Wajib untuk YDP) *</label>
+                <select id="new-inv-branch" class="portal-input"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Jawatan Rasmi</label>
+                <input type="text" id="new-inv-position" placeholder="Cth: YDP PERMAS UKM / Setiausaha Agung" class="portal-input">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Nama Penerima (Pilihan)</label>
+                <input type="text" id="new-inv-name" placeholder="Nama penerima jemputan" class="portal-input">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">Kunci Emel Spesifik (Pilihan)</label>
+                <input type="email" id="new-inv-email" placeholder="Kosongkan jika bebas" class="portal-input">
+              </div>
+              <div class="flex items-end">
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-red-700 to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-black text-xs shadow-lg transition cursor-pointer">
+                  Jana Kod &amp; Pautan Jemputan
+                </button>
+              </div>
+            </form>
+
+            <!-- Newly generated invite quick-copy banner -->
+            <div id="generated-invite-box" class="hidden mt-5 rounded-2xl bg-emerald-950/60 border border-emerald-500/40 p-4 space-y-2">
+              <div class="text-xs font-bold text-emerald-300">Jemputan Berjaya Dijana! Kongsikan kod atau pautan ini:</div>
+              <div class="flex flex-col sm:flex-row gap-2">
+                <input type="text" id="generated-invite-link" readonly class="portal-input font-mono text-xs text-amber-300">
+                <button type="button" onclick="copyGeneratedInvite()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs whitespace-nowrap cursor-pointer">
+                  Salin Pautan
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active & Past Invites Table -->
+          <div class="portal-card rounded-2xl p-5">
+            <h3 class="font-heading font-bold text-base text-white mb-3">Senarai Jemputan Pentadbiran</h3>
+            <div id="invites-list-container" class="space-y-2.5"></div>
+          </div>
+
+          <!-- Administrative Users Table -->
+          <div class="portal-card rounded-2xl p-5">
+            <h3 class="font-heading font-bold text-base text-white mb-3">Senarai Akaun Pentadbiran Aktif</h3>
+            <div id="users-list-container" class="space-y-2.5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================
+       MODALS
+  ======================================================== -->
+
+  <!-- Modal 1: Submit Kertas Kerja (YDP Cawangan) -->
+  <div id="modal-new-proposal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="portal-card rounded-3xl max-w-2xl w-full p-6 sm:p-8 my-8 border-amber-500/30 shadow-2xl">
+      <div class="flex items-center justify-between mb-5">
+        <div>
+          <h3 class="font-heading text-xl font-black text-white">Hantar Kertas Kerja Kolaborasi</h3>
+          <p class="text-xs text-slate-400">Kertas kerja akan disemak oleh Majlis Tertinggi &amp; diluluskan oleh Presiden PERMAS Nasional.</p>
+        </div>
+        <button onclick="closeModal('modal-new-proposal')" class="text-slate-400 hover:text-white text-xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+      <form id="new-proposal-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Tajuk Program / Kertas Kerja *</label>
+          <input type="text" id="prop-title" required placeholder="Contoh: Karnival Kebajikan Siswa Selangor UKM x PERMAS Nasional" class="portal-input">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Kategori Program *</label>
+            <select id="prop-category" required class="portal-input">
+              <option value="Program Kebajikan">Program Kebajikan</option>
+              <option value="Akademik &amp; Kerjaya">Akademik &amp; Kerjaya</option>
+              <option value="Kepimpinan &amp; Advokasi">Kepimpinan &amp; Advokasi</option>
+              <option value="Sukan &amp; Kebudayaan">Sukan &amp; Kebudayaan</option>
+              <option value="Sukarelawan &amp; Komuniti">Sukarelawan &amp; Komuniti</option>
+              <option value="Lain-lain">Lain-lain</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Tarikh Cadangan *</label>
+            <input type="date" id="prop-date" required class="portal-input">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Lokasi / Tempat *</label>
+            <input type="text" id="prop-venue" required placeholder="Contoh: DECTAR, UKM Bangi" class="portal-input">
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1">Sasaran Peserta</label>
+              <input type="number" id="prop-participants" min="0" placeholder="200" class="portal-input">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1">Anggaran Bajet (RM)</label>
+              <input type="number" id="prop-budget" min="0" step="0.01" placeholder="5000" class="portal-input">
+            </div>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Keperluan Kolaborasi daripada PERMAS Nasional</label>
+          <input type="text" id="prop-needs" placeholder="Contoh: Peruntukan dana RM2,000, wakil perasmi MT, hebahan media rasmi" class="portal-input">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Ringkasan Objektif &amp; Cadangan Pelaksanaan *</label>
+          <textarea id="prop-summary" required rows="4" placeholder="Nyatakan latar belakang, objektif, impak kepada Anak Selangor dan bentuk kerjasama yang dicadangkan..." class="portal-input"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Muat Naik Fail Kertas Kerja (PDF/DOCX, maks 10MB)</label>
+            <input type="file" id="prop-file" accept=".pdf,.doc,.docx,.ppt,.pptx,.png,.jpg,.jpeg" class="portal-input text-xs">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Atau Pautan Google Drive / Dokumen (Pilihan)</label>
+            <input type="url" id="prop-link" placeholder="https://drive.google.com/..." class="portal-input">
+          </div>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('modal-new-proposal')" class="px-4 py-2.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Batal</button>
+          <button type="submit" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-black text-xs shadow-lg cursor-pointer">Hantar Kertas Kerja</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal 2: Presiden Decision on Kertas Kerja -->
+  <div id="modal-decide-proposal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="portal-card rounded-3xl max-w-lg w-full p-6 border-amber-500/40 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-heading text-lg font-black text-amber-300">Keputusan Presiden PERMAS</h3>
+        <button onclick="closeModal('modal-decide-proposal')" class="text-slate-400 hover:text-white text-xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+      <div id="decide-proposal-info" class="rounded-xl bg-slate-900/90 border border-slate-700 p-3 text-xs text-slate-300"></div>
+      <form id="decide-proposal-form" class="space-y-4">
+        <input type="hidden" id="decide-proposal-id">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5">Keputusan *</label>
+          <select id="decide-proposal-status" required class="portal-input">
+            <option value="approved">LULUSKAN (Approve) Kolaborasi</option>
+            <option value="rejected">TOLAK (Reject) Kertas Kerja</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5">Nota / Sebab Keputusan (Wajib diisi) *</label>
+          <textarea id="decide-proposal-note" required rows="4" placeholder="Nyatakan sebab kelulusan, syarat kolaborasi, atau sebab penolakan / penambahbaikan yang diperlukan..." class="portal-input"></textarea>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button type="button" onclick="closeModal('modal-decide-proposal')" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Batal</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs cursor-pointer">Rekod Keputusan Rasmi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal 3: YDP Student Rejection / Approval Note -->
+  <div id="modal-review-student" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="portal-card rounded-3xl max-w-md w-full p-6 border-slate-700 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="review-student-title" class="font-heading text-lg font-black text-white">Pengesahan Pelajar</h3>
+        <button onclick="closeModal('modal-review-student')" class="text-slate-400 hover:text-white text-xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+      <div id="review-student-info" class="text-xs text-slate-300 bg-slate-900/80 rounded-xl p-3 border border-slate-800"></div>
+      <form id="review-student-form" class="space-y-4">
+        <input type="hidden" id="review-student-id">
+        <input type="hidden" id="review-student-decision">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5">Catatan / Sebab</label>
+          <textarea id="review-student-note" rows="3" placeholder="Masukkan catatan pengesahan atau sebab penolakan..." class="portal-input"></textarea>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button type="button" onclick="closeModal('modal-review-student')" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Batal</button>
+          <button type="submit" id="review-student-submit" class="px-5 py-2 rounded-xl bg-emerald-600 text-white font-bold text-xs cursor-pointer">Sahkan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal 4: Change Password -->
+  <div id="modal-change-password" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="portal-card rounded-3xl max-w-md w-full p-6 border-slate-700 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-heading text-lg font-black text-white">Tukar Kata Laluan</h3>
+        <button onclick="closeModal('modal-change-password')" class="text-slate-400 hover:text-white text-xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+      <form id="change-password-form" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Kata Laluan Semasa *</label>
+          <input type="password" id="cp-current" required class="portal-input">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Kata Laluan Baharu (Min. 6 aksara) *</label>
+          <input type="password" id="cp-new" required minlength="6" class="portal-input">
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('modal-change-password')" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Batal</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-red-700 hover:bg-red-600 text-white font-bold text-xs cursor-pointer">Kemaskini Kata Laluan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="mt-auto border-t border-slate-800/80 bg-slate-950 py-6 text-center text-xs text-slate-500">
+    &copy; 2026 Persatuan Mahasiswa Selangor (PERMAS) Kebangsaan &bull; Portal Pentadbiran &amp; Pangkalan Data Anak Selangor
+  </footer>
+
+  <script src="js/data.js?v=8"></script>
+  <script src="js/pentadbiran.js?v=1"></script>
+</body>
+</html>
