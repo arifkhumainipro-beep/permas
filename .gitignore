@@ -9,3 +9,7 @@ assets/insta_leadership_1.jpg
 js/aduan-submissions.json
 assets/ahli/raw/
 process_mt_photos.py
+permas_admin.db
+permas_admin.db-wal
+permas_admin.db-shm
+uploads/
