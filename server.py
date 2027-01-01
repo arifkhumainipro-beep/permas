@@ -23,6 +23,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import admin_backend
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 CACHE_PATH = os.path.join(ROOT_DIR, 'js', 'live-news-cache.json')
@@ -817,10 +818,35 @@ class PermasRequestHandler(http.server.SimpleHTTPRequestHandler):
         self.send_header('Pragma', 'no-cache')
         super().end_headers()
 
+    def _get_auth_token(self, qs=None) -> str:
+        auth_header = self.headers.get('Authorization', '')
+        if auth_header.startswith('Bearer '):
+            return auth_header[7:].strip()
+        if qs and 'token' in qs:
+            return (qs.get('token', [''])[0] or '').strip()
+        return ''
+
+    def _read_json_body(self) -> dict:
+        length = int(self.headers.get('Content-Length', '0'))
+        if length <= 0:
+            return {}
+        raw = self.rfile.read(length).decode('utf-8')
+        return json.loads(raw)
+
+    def _send_binary(self, status_code: int, data: bytes, content_type: str, filename: str = ''):
+        self.send_response(status_code)
+        self.send_header('Content-Type', content_type)
+        self.send_header('Content-Length', str(len(data)))
+        if filename:
+            safe_fn = filename.replace('"', '')
+            self.send_header('Content-Disposition', f'attachment; filename="{safe_fn}"')
+        self.end_headers()
+        self.wfile.write(data)
+
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
+        qs = urllib.parse.parse_qs(parsed.query)
         if parsed.path == '/api/live-news':
-            qs = urllib.parse.parse_qs(parsed.query)
             force_refresh = qs.get('refresh', ['0'])[0] == '1'
             payload = refresh_cache(force=force_refresh)
             body = json.dumps(payload, ensure_ascii=False).encode('utf-8')
@@ -832,14 +858,12 @@ class PermasRequestHandler(http.server.SimpleHTTPRequestHandler):
             return
 
         if parsed.path == '/api/git-sync':
-            qs = urllib.parse.parse_qs(parsed.query)
             force_sync = qs.get('force', ['0'])[0] == '1'
             payload = sync_to_github(force_cache=force_sync)
             self._send_json(200, payload)
             return
 
         if parsed.path == '/api/sync-drive-photos':
-            qs = urllib.parse.parse_qs(parsed.query)
             force_sync = qs.get('force', ['0'])[0] == '1'
             payload = sync_drive_mt_photos(force=force_sync)
             self._send_json(200, payload)
@@ -847,6 +871,73 @@ class PermasRequestHandler(http.server.SimpleHTTPRequestHandler):
 
         if parsed.path == '/api/warta':
             self._send_json(200, load_warta_data())
+            return
+
+        # ---- PORTAL PENTADBIRAN & ANAK SELANGOR GET APIs ----
+        if parsed.path == '/api/portal/invite-info':
+            code = qs.get('code', [''])[0]
+            status_code, payload = admin_backend.handle_invite_info(code)
+            self._send_json(status_code, payload)
+            return
+
+        if parsed.path.startswith('/api/portal/'):
+            token = self._get_auth_token(qs)
+            user = admin_backend.authenticate_token(token)
+            if not user:
+                self._send_json(401, {'status': 'error', 'message': 'Sesi tamat atau belum log masuk. Sila log masuk semula.'})
+                return
+
+            if parsed.path == '/api/portal/me':
+                code, payload = admin_backend.handle_me(user)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/dashboard':
+                code, payload = admin_backend.handle_dashboard(user)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/invites':
+                code, payload = admin_backend.handle_list_invites(user)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/users':
+                code, payload = admin_backend.handle_list_users(user)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/students':
+                code, payload = admin_backend.handle_list_students(user, qs)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/students/export':
+                code, csv_bytes, filename = admin_backend.handle_export_students_csv(user, qs)
+                if code != 200:
+                    self._send_json(code, {'status': 'error', 'message': 'Gagal mengeksport data.'})
+                    return
+                self._send_binary(200, csv_bytes, 'text/csv; charset=utf-8', filename)
+                return
+
+            if parsed.path == '/api/portal/proposals':
+                code, payload = admin_backend.handle_list_proposals(user, qs)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/proposals/download':
+                try:
+                    pid = int(qs.get('id', ['0'])[0])
+                except ValueError:
+                    pid = 0
+                code, file_bytes, filename = admin_backend.handle_download_proposal(user, pid)
+                if code != 200:
+                    self._send_json(code, {'status': 'error', 'message': 'Fail lampiran tidak ditemui atau akses ditolak.'})
+                    return
+                self._send_binary(200, file_bytes, 'application/octet-stream', filename)
+                return
+
+            self._send_json(404, {'status': 'error', 'message': 'Endpoint tidak ditemui.'})
             return
 
         super().do_GET()
@@ -894,6 +985,84 @@ class PermasRequestHandler(http.server.SimpleHTTPRequestHandler):
                 self._send_json(400, {'status': 'error', 'message': str(exc)})
             return
 
+        # ---- PORTAL PENTADBIRAN & ANAK SELANGOR POST APIs ----
+        if parsed.path.startswith('/api/portal/'):
+            try:
+                data = self._read_json_body()
+            except Exception as exc:
+                self._send_json(400, {'status': 'error', 'message': f'Format JSON tidak sah: {exc}'})
+                return
+
+            # Public auth endpoints
+            if parsed.path == '/api/portal/login':
+                code, payload = admin_backend.handle_login(data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/logout':
+                code, payload = admin_backend.handle_logout(self._get_auth_token())
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/accept-invite':
+                code, payload = admin_backend.handle_accept_invite(data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/register-student':
+                code, payload = admin_backend.handle_register_student(data)
+                self._send_json(code, payload)
+                return
+
+            # Authenticated endpoints
+            user = admin_backend.authenticate_token(self._get_auth_token())
+            if not user:
+                self._send_json(401, {'status': 'error', 'message': 'Sesi tamat atau belum log masuk. Sila log masuk semula.'})
+                return
+
+            if parsed.path == '/api/portal/change-password':
+                code, payload = admin_backend.handle_change_password(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/invites':
+                code, payload = admin_backend.handle_create_invite(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/invites/revoke':
+                code, payload = admin_backend.handle_revoke_invite(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/users/toggle':
+                code, payload = admin_backend.handle_toggle_user(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/student/update-profile':
+                code, payload = admin_backend.handle_update_student_profile(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/students/review':
+                code, payload = admin_backend.handle_review_student(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/proposals':
+                code, payload = admin_backend.handle_create_proposal(user, data)
+                self._send_json(code, payload)
+                return
+
+            if parsed.path == '/api/portal/proposals/decide':
+                code, payload = admin_backend.handle_decide_proposal(user, data)
+                self._send_json(code, payload)
+                return
+
+            self._send_json(404, {'status': 'error', 'message': 'Endpoint tidak ditemui.'})
+            return
+
         self.send_error(404)
 
     def log_message(self, format, *args):
@@ -904,6 +1073,7 @@ class PermasRequestHandler(http.server.SimpleHTTPRequestHandler):
 class ThreadingHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True
     allow_reuse_address = True
+    request_queue_size = 64
 
 
 def main():
@@ -926,6 +1096,8 @@ def main():
         res = sync_to_github(force_cache=True)
         print(json.dumps(res, ensure_ascii=False))
         return
+
+    admin_backend.init_db()
 
     updater = threading.Thread(target=background_news_updater, daemon=True)
     updater.start()
